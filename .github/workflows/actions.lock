@@ -16,6 +16,7 @@ workflows:
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-node@v6.5.0'
         - 'apify/actions@v1.1.2'
+        - 'apify/actions@v1.15.0'
 dependencies:
     'actions/cache@v4':
         ref: 'v4'
@@ -52,6 +53,11 @@ dependencies:
             - 'actions/github-script@v8'
             - 'pierotofy/set-swap-space@v1.0'
             - 'pnpm/action-setup@v6.0.8'
+    'apify/actions@v1.15.0':
+        ref: 'v1.15.0'
+        commit: 'sha1-fdcde7e606040a4668377b94402d43f37acd5b19'
+        owner_id: 24586296
+        repo_id: 1238646352
     'nick-fields/retry@v3.0.2':
         ref: 'v3.0.2'
         commit: 'sha1-ce71cc2ab81d554ebbe88c79ab5975992d79ba08'
